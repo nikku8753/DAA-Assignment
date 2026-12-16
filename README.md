@@ -90,6 +90,7 @@ DAA LeetCode Assignment Solutions
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/nikku8753/DAA-Assignment/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/nikku8753/DAA-Assignment/tree/master/0199-binary-tree-right-side-view) |
@@ -103,6 +104,7 @@ DAA LeetCode Assignment Solutions
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0101-symmetric-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/nikku8753/DAA-Assignment/tree/master/0199-binary-tree-right-side-view) |
 | [0437-path-sum-iii](https://github.com/nikku8753/DAA-Assignment/tree/master/0437-path-sum-iii) |
@@ -113,6 +115,7 @@ DAA LeetCode Assignment Solutions
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/nikku8753/DAA-Assignment/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/nikku8753/DAA-Assignment/tree/master/0199-binary-tree-right-side-view) |
@@ -130,6 +133,7 @@ DAA LeetCode Assignment Solutions
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/nikku8753/DAA-Assignment/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/nikku8753/DAA-Assignment/tree/master/0199-binary-tree-right-side-view) |
