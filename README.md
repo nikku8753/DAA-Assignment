@@ -15,6 +15,7 @@ DAA LeetCode Assignment Solutions
 | [0088-merge-sorted-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0088-merge-sorted-array) |
 | [0162-find-peak-element](https://github.com/nikku8753/DAA-Assignment/tree/master/0162-find-peak-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0215-kth-largest-element-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/nikku8753/DAA-Assignment/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/nikku8753/DAA-Assignment/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/nikku8753/DAA-Assignment/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0912-sort-an-array) |
@@ -152,6 +153,7 @@ DAA LeetCode Assignment Solutions
 ## Hash Table
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/nikku8753/DAA-Assignment/tree/master/0496-next-greater-element-i) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Search Tree
 |  |
@@ -185,6 +187,7 @@ DAA LeetCode Assignment Solutions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/nikku8753/DAA-Assignment/tree/master/0020-valid-parentheses) |
+| [0496-next-greater-element-i](https://github.com/nikku8753/DAA-Assignment/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/nikku8753/DAA-Assignment/tree/master/0503-next-greater-element-ii) |
 ## Bracket Sequences
 |  |
@@ -193,5 +196,6 @@ DAA LeetCode Assignment Solutions
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/nikku8753/DAA-Assignment/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/nikku8753/DAA-Assignment/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
