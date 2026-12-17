@@ -9,6 +9,7 @@ DAA LeetCode Assignment Solutions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/nikku8753/DAA-Assignment/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/nikku8753/DAA-Assignment/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/nikku8753/DAA-Assignment/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/nikku8753/DAA-Assignment/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/nikku8753/DAA-Assignment/tree/master/0074-search-a-2d-matrix) |
@@ -37,6 +38,7 @@ DAA LeetCode Assignment Solutions
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/nikku8753/DAA-Assignment/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/nikku8753/DAA-Assignment/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0088-merge-sorted-array) |
 ## Sorting
 |  |
@@ -80,6 +82,7 @@ DAA LeetCode Assignment Solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/nikku8753/DAA-Assignment/tree/master/0005-longest-palindromic-substring) |
+| [0042-trapping-rain-water](https://github.com/nikku8753/DAA-Assignment/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/nikku8753/DAA-Assignment/tree/master/0053-maximum-subarray) |
 ## String
 |  |
@@ -187,6 +190,7 @@ DAA LeetCode Assignment Solutions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/nikku8753/DAA-Assignment/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/nikku8753/DAA-Assignment/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/nikku8753/DAA-Assignment/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/nikku8753/DAA-Assignment/tree/master/0503-next-greater-element-ii) |
 ## Bracket Sequences
@@ -196,6 +200,7 @@ DAA LeetCode Assignment Solutions
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/nikku8753/DAA-Assignment/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/nikku8753/DAA-Assignment/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/nikku8753/DAA-Assignment/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
