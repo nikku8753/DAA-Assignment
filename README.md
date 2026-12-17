@@ -83,6 +83,7 @@ DAA LeetCode Assignment Solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/nikku8753/DAA-Assignment/tree/master/0005-longest-palindromic-substring) |
+| [0020-valid-parentheses](https://github.com/nikku8753/DAA-Assignment/tree/master/0020-valid-parentheses) |
 ## Manacher
 |  |
 | ------- |
@@ -179,4 +180,12 @@ DAA LeetCode Assignment Solutions
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/nikku8753/DAA-Assignment/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/nikku8753/DAA-Assignment/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
