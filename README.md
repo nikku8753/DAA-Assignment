@@ -13,6 +13,7 @@ DAA LeetCode Assignment Solutions
 | [0048-rotate-image](https://github.com/nikku8753/DAA-Assignment/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/nikku8753/DAA-Assignment/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/nikku8753/DAA-Assignment/tree/master/0074-search-a-2d-matrix) |
+| [0084-largest-rectangle-in-histogram](https://github.com/nikku8753/DAA-Assignment/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0088-merge-sorted-array) |
 | [0162-find-peak-element](https://github.com/nikku8753/DAA-Assignment/tree/master/0162-find-peak-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0215-kth-largest-element-in-an-array) |
@@ -193,6 +194,7 @@ DAA LeetCode Assignment Solutions
 | ------- |
 | [0020-valid-parentheses](https://github.com/nikku8753/DAA-Assignment/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/nikku8753/DAA-Assignment/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/nikku8753/DAA-Assignment/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/nikku8753/DAA-Assignment/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/nikku8753/DAA-Assignment/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/nikku8753/DAA-Assignment/tree/master/0907-sum-of-subarray-minimums) |
@@ -204,7 +206,12 @@ DAA LeetCode Assignment Solutions
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/nikku8753/DAA-Assignment/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/nikku8753/DAA-Assignment/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/nikku8753/DAA-Assignment/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/nikku8753/DAA-Assignment/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/nikku8753/DAA-Assignment/tree/master/0907-sum-of-subarray-minimums) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/nikku8753/DAA-Assignment/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
