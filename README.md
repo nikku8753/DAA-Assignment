@@ -22,6 +22,7 @@ DAA LeetCode Assignment Solutions
 | [0704-binary-search](https://github.com/nikku8753/DAA-Assignment/tree/master/0704-binary-search) |
 | [0907-sum-of-subarray-minimums](https://github.com/nikku8753/DAA-Assignment/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0912-sort-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nikku8753/DAA-Assignment/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -42,6 +43,7 @@ DAA LeetCode Assignment Solutions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/nikku8753/DAA-Assignment/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0088-merge-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nikku8753/DAA-Assignment/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
@@ -92,6 +94,7 @@ DAA LeetCode Assignment Solutions
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/nikku8753/DAA-Assignment/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/nikku8753/DAA-Assignment/tree/master/0020-valid-parentheses) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nikku8753/DAA-Assignment/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Manacher
 |  |
 | ------- |
