@@ -130,6 +130,7 @@ DAA LeetCode Assignment Solutions
 | [0938-range-sum-of-bst](https://github.com/nikku8753/DAA-Assignment/tree/master/0938-range-sum-of-bst) |
 | [0951-flip-equivalent-binary-trees](https://github.com/nikku8753/DAA-Assignment/tree/master/0951-flip-equivalent-binary-trees) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/nikku8753/DAA-Assignment/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -159,6 +160,7 @@ DAA LeetCode Assignment Solutions
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/nikku8753/DAA-Assignment/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/nikku8753/DAA-Assignment/tree/master/0199-binary-tree-right-side-view) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/nikku8753/DAA-Assignment/tree/master/1971-find-if-path-exists-in-graph) |
 ## Hash Table
 |  |
 | ------- |
@@ -217,4 +219,12 @@ DAA LeetCode Assignment Solutions
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/nikku8753/DAA-Assignment/tree/master/0084-largest-rectangle-in-histogram) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/nikku8753/DAA-Assignment/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/nikku8753/DAA-Assignment/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
