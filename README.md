@@ -127,6 +127,7 @@ DAA LeetCode Assignment Solutions
 | [0543-diameter-of-binary-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0572-subtree-of-another-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0669-trim-a-binary-search-tree) |
+| [0684-redundant-connection](https://github.com/nikku8753/DAA-Assignment/tree/master/0684-redundant-connection) |
 | [0938-range-sum-of-bst](https://github.com/nikku8753/DAA-Assignment/tree/master/0938-range-sum-of-bst) |
 | [0951-flip-equivalent-binary-trees](https://github.com/nikku8753/DAA-Assignment/tree/master/0951-flip-equivalent-binary-trees) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -159,6 +160,7 @@ DAA LeetCode Assignment Solutions
 | [0101-symmetric-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/nikku8753/DAA-Assignment/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/nikku8753/DAA-Assignment/tree/master/0199-binary-tree-right-side-view) |
+| [0684-redundant-connection](https://github.com/nikku8753/DAA-Assignment/tree/master/0684-redundant-connection) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/nikku8753/DAA-Assignment/tree/master/1971-find-if-path-exists-in-graph) |
 ## Hash Table
@@ -222,9 +224,11 @@ DAA LeetCode Assignment Solutions
 ## Union-Find
 |  |
 | ------- |
+| [0684-redundant-connection](https://github.com/nikku8753/DAA-Assignment/tree/master/0684-redundant-connection) |
 | [1971-find-if-path-exists-in-graph](https://github.com/nikku8753/DAA-Assignment/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
+| [0684-redundant-connection](https://github.com/nikku8753/DAA-Assignment/tree/master/0684-redundant-connection) |
 | [1971-find-if-path-exists-in-graph](https://github.com/nikku8753/DAA-Assignment/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
