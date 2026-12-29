@@ -94,6 +94,7 @@ DAA LeetCode Assignment Solutions
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/nikku8753/DAA-Assignment/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/nikku8753/DAA-Assignment/tree/master/0020-valid-parentheses) |
+| [0127-word-ladder](https://github.com/nikku8753/DAA-Assignment/tree/master/0127-word-ladder) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nikku8753/DAA-Assignment/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Manacher
 |  |
@@ -160,6 +161,7 @@ DAA LeetCode Assignment Solutions
 | [0100-same-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/nikku8753/DAA-Assignment/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0127-word-ladder](https://github.com/nikku8753/DAA-Assignment/tree/master/0127-word-ladder) |
 | [0199-binary-tree-right-side-view](https://github.com/nikku8753/DAA-Assignment/tree/master/0199-binary-tree-right-side-view) |
 | [0684-redundant-connection](https://github.com/nikku8753/DAA-Assignment/tree/master/0684-redundant-connection) |
 | [0785-is-graph-bipartite](https://github.com/nikku8753/DAA-Assignment/tree/master/0785-is-graph-bipartite) |
@@ -168,6 +170,7 @@ DAA LeetCode Assignment Solutions
 ## Hash Table
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/nikku8753/DAA-Assignment/tree/master/0127-word-ladder) |
 | [0496-next-greater-element-i](https://github.com/nikku8753/DAA-Assignment/tree/master/0496-next-greater-element-i) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Search Tree
@@ -243,4 +246,8 @@ DAA LeetCode Assignment Solutions
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/nikku8753/DAA-Assignment/tree/master/0785-is-graph-bipartite) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/nikku8753/DAA-Assignment/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
