@@ -89,6 +89,7 @@ DAA LeetCode Assignment Solutions
 | [0042-trapping-rain-water](https://github.com/nikku8753/DAA-Assignment/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/nikku8753/DAA-Assignment/tree/master/0053-maximum-subarray) |
 | [0907-sum-of-subarray-minimums](https://github.com/nikku8753/DAA-Assignment/tree/master/0907-sum-of-subarray-minimums) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/nikku8753/DAA-Assignment/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## String
 |  |
 | ------- |
@@ -238,6 +239,7 @@ DAA LeetCode Assignment Solutions
 | [0684-redundant-connection](https://github.com/nikku8753/DAA-Assignment/tree/master/0684-redundant-connection) |
 | [0785-is-graph-bipartite](https://github.com/nikku8753/DAA-Assignment/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/nikku8753/DAA-Assignment/tree/master/1971-find-if-path-exists-in-graph) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/nikku8753/DAA-Assignment/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -250,4 +252,16 @@ DAA LeetCode Assignment Solutions
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/nikku8753/DAA-Assignment/tree/master/0127-word-ladder) |
+## Topological Sort
+|  |
+| ------- |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/nikku8753/DAA-Assignment/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+## Shortest Path
+|  |
+| ------- |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/nikku8753/DAA-Assignment/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/nikku8753/DAA-Assignment/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 <!---LeetCode Topics End-->
