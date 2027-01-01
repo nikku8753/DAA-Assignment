@@ -30,6 +30,7 @@ DAA LeetCode Assignment Solutions
 | [0035-search-insert-position](https://github.com/nikku8753/DAA-Assignment/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/nikku8753/DAA-Assignment/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/nikku8753/DAA-Assignment/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/nikku8753/DAA-Assignment/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/nikku8753/DAA-Assignment/tree/master/0704-binary-search) |
 ## Matrix
 |  |
@@ -264,4 +265,8 @@ DAA LeetCode Assignment Solutions
 |  |
 | ------- |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/nikku8753/DAA-Assignment/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/nikku8753/DAA-Assignment/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
