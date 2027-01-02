@@ -19,6 +19,7 @@ DAA LeetCode Assignment Solutions
 | [0215-kth-largest-element-in-an-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0215-kth-largest-element-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/nikku8753/DAA-Assignment/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/nikku8753/DAA-Assignment/tree/master/0503-next-greater-element-ii) |
+| [0646-maximum-length-of-pair-chain](https://github.com/nikku8753/DAA-Assignment/tree/master/0646-maximum-length-of-pair-chain) |
 | [0704-binary-search](https://github.com/nikku8753/DAA-Assignment/tree/master/0704-binary-search) |
 | [0907-sum-of-subarray-minimums](https://github.com/nikku8753/DAA-Assignment/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0912-sort-an-array) |
@@ -50,6 +51,7 @@ DAA LeetCode Assignment Solutions
 | ------- |
 | [0088-merge-sorted-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0215-kth-largest-element-in-an-array) |
+| [0646-maximum-length-of-pair-chain](https://github.com/nikku8753/DAA-Assignment/tree/master/0646-maximum-length-of-pair-chain) |
 | [0912-sort-an-array](https://github.com/nikku8753/DAA-Assignment/tree/master/0912-sort-an-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Divide and Conquer
@@ -89,6 +91,7 @@ DAA LeetCode Assignment Solutions
 | [0005-longest-palindromic-substring](https://github.com/nikku8753/DAA-Assignment/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/nikku8753/DAA-Assignment/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/nikku8753/DAA-Assignment/tree/master/0053-maximum-subarray) |
+| [0646-maximum-length-of-pair-chain](https://github.com/nikku8753/DAA-Assignment/tree/master/0646-maximum-length-of-pair-chain) |
 | [0907-sum-of-subarray-minimums](https://github.com/nikku8753/DAA-Assignment/tree/master/0907-sum-of-subarray-minimums) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/nikku8753/DAA-Assignment/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## String
@@ -271,4 +274,12 @@ DAA LeetCode Assignment Solutions
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/nikku8753/DAA-Assignment/tree/master/0278-first-bad-version) |
+## Greedy
+|  |
+| ------- |
+| [0646-maximum-length-of-pair-chain](https://github.com/nikku8753/DAA-Assignment/tree/master/0646-maximum-length-of-pair-chain) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0646-maximum-length-of-pair-chain](https://github.com/nikku8753/DAA-Assignment/tree/master/0646-maximum-length-of-pair-chain) |
 <!---LeetCode Topics End-->
