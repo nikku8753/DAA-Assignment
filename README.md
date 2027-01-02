@@ -97,6 +97,7 @@ DAA LeetCode Assignment Solutions
 | [0005-longest-palindromic-substring](https://github.com/nikku8753/DAA-Assignment/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/nikku8753/DAA-Assignment/tree/master/0020-valid-parentheses) |
 | [0127-word-ladder](https://github.com/nikku8753/DAA-Assignment/tree/master/0127-word-ladder) |
+| [1796-second-largest-digit-in-a-string](https://github.com/nikku8753/DAA-Assignment/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nikku8753/DAA-Assignment/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Manacher
 |  |
@@ -175,6 +176,7 @@ DAA LeetCode Assignment Solutions
 | [0127-word-ladder](https://github.com/nikku8753/DAA-Assignment/tree/master/0127-word-ladder) |
 | [0496-next-greater-element-i](https://github.com/nikku8753/DAA-Assignment/tree/master/0496-next-greater-element-i) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/nikku8753/DAA-Assignment/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1796-second-largest-digit-in-a-string](https://github.com/nikku8753/DAA-Assignment/tree/master/1796-second-largest-digit-in-a-string) |
 ## Binary Search Tree
 |  |
 | ------- |
